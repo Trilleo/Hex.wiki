@@ -18,6 +18,7 @@
 - [Sound sequences](Sound-Sequences)
 - [Config profiles](Config-Profiles)
 - [Keybind shortcuts](Keybind-Shortcuts)
+- [Command rings](Command-Rings)
 - [Control switches](Control-Switches)
 - [Attack mode switch](Attack-Mode-Switch)
 - [Freecam](Freecam)
@@ -31,11 +32,13 @@
 - [Regions](Regions)
 - [Entity highlight](Entity-Highlight)
 - [Block highlight](Block-Highlight)
+- [Block protection](Block-Protection)
 - [Chat highlight](Chat-Highlight)
 - [Share to chat](Share-to-Chat)
 - [Notebook](Notebook)
 - [Command suggestions](Command-Suggestions)
 - [trilleo.net sync](Trilleo-Sync)
+- [Privacy mode](Privacy-Mode)
 - [Languages](Languages)
 
 **Help**

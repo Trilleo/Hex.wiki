@@ -10,6 +10,7 @@ touch these — the [config menu](Configuration) covers everything — but they 
 | `profiles.json`       | Which profiles exist, which is active, their auto-switch rules                     | — (owns the system)              |
 | `profiles/<name>/`    | One directory per profile: a copy of the files below                               | —                                |
 | `keybinds.json`       | [Keybind shortcuts](Keybind-Shortcuts) and [control switches](Control-Switches)    | ✅                               |
+| `command_rings.json`  | [Command rings](Command-Rings), their slices, and the ring's look and sounds       | ✅                               |
 | `freecam.json`        | [Freecam](Freecam) settings                                                        | ✅                               |
 | `sensitivity.json`    | [Mouse sensitivity](Mouse-Sensitivity) settings and sticky angles                  | ✅                               |
 | `hand.json`           | [Hand display](Hand-Display) settings                                              | ✅                               |
@@ -20,6 +21,7 @@ touch these — the [config menu](Configuration) covers everything — but they 
 | `regions.json`        | [Regions](Regions) and their settings                                              | ✅                               |
 | `highlights.json`     | [Entity highlight](Entity-Highlight) rules and their settings                      | ✅                               |
 | `block_highlights.json` | [Block highlight](Block-Highlight) rules and their settings                      | ✅                               |
+| `block_protection.json` | [Block protection](Block-Protection) rules and lock-on mining                    | ✅                               |
 | `chathighlights.json` | [Chat highlight](Chat-Highlight) rules and their settings                          | ✅                               |
 | `chat_share.json`     | [Share to chat](Share-to-Chat) settings and the panel's last choices               | ✅                               |
 | `suggest.json`        | [Command suggestions](Command-Suggestions) *settings*                              | ✅                               |
@@ -28,6 +30,7 @@ touch these — the [config menu](Configuration) covers everything — but they 
 | `item_custom.json`    | [Item customizations](Item-Customization)                                          | ❌ per installation              |
 | `colors.json`         | The [colour picker](Colour-Picker)'s recent colours                                | ❌ per installation              |
 | `update.json`         | [Auto-updater](Updating) settings                                                  | ❌ per installation              |
+| `privacy.json`        | Whether [privacy mode](Privacy-Mode) is on                                         | ❌ per installation              |
 | `trilleo-sync.json`   | [trilleo.net sync](Trilleo-Sync) settings                                          | ❌ per installation              |
 | `trilleo-account.json` | Your trilleo.net link token — **keep it private**, never share this file           | ❌ never                         |
 | `reminder_state.json` | Every reminder's live countdown                                                    | ❌ per installation              |

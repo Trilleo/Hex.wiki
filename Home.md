@@ -19,6 +19,7 @@ anywhere, and it has no server-side half — there is nothing to install for you
 | [Sound sequences](Sound-Sequences)         | Build multi-note alert sounds on a timeline, then use them anywhere     |
 | [Config profiles](Config-Profiles)         | Named setups you switch by hand or automatically per server or island   |
 | [Keybind shortcuts](Keybind-Shortcuts)     | A key combo runs a delayed sequence of commands or chat messages        |
+| [Command rings](Command-Rings)             | Hold a key, flick the mouse at a slice of a ring, let go to run it      |
 | [Control switches](Control-Switches)       | Cycle one of Minecraft's own controls between two or more keys, in-game |
 | [Attack mode switch](Attack-Mode-Switch)   | Flip Attack/Destroy between hold and toggle with a keypress             |
 | [Freecam](Freecam)                         | Detach the camera and fly it around while your character stays put      |
@@ -32,12 +33,14 @@ anywhere, and it has no server-side half — there is nothing to install for you
 | [Regions](Regions)                         | Areas you draw that announce themselves when you walk in                |
 | [Entity highlight](Entity-Highlight)       | Mobs you pick, lit up in your colour, announcing themselves when new    |
 | [Block highlight](Block-Highlight)         | Block types you pick, outlined wherever they are in the loaded world    |
+| [Block protection](Block-Protection)       | Blocks you pick can't be broken by a stray swing; lock-on mining       |
 | [Chat highlight](Chat-Highlight)           | Words you pick, repainted in chat, optionally announced or hidden       |
 | [Share to chat](Share-to-Chat)             | Send your coords, island, server or held item to any channel in a click |
 | [Notebook](Notebook)                       | Markdown notes with folders, tags and search, kept between sessions     |
 | [Command suggestions](Command-Suggestions) | Learns the commands you use and completes them, ranked by context       |
 | [trilleo.net sync](Trilleo-Sync)           | Uploads your attribute levels and Hunting Box to trilleo.net            |
 | [Auto-update](Updating)                    | Hex downloads new releases itself and applies them on exit              |
+| [Privacy mode](Privacy-Mode)               | One switch that cuts Hex off from every external service                |
 | [Languages](Languages)                     | English and 简体中文, following Minecraft's own language setting        |
 
 ## Quick reference
