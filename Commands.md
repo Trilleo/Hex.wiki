@@ -24,10 +24,12 @@ Run `/hexa` on its own to see the mod version and which subcommands exist. Runni
 | `/hexa protect …`   | [Block protection](Block-Protection)          |
 | `/hexa scatha …`    | [Scatha tunnels](Scatha-Tunnels)              |
 | `/hexa cache …`     | [World cache](World-Cache)                    |
+| `/hexa puzzle …`    | [Dungeon puzzles](Dungeon-Puzzles)            |
 | `/hexa chat …`      | [Chat highlight](Chat-Highlight)              |
 | `/hexa share`       | Open the [share to chat](Share-to-Chat) panel |
 | `/hexa note …`      | [Notebook](Notebook)                          |
 | `/hexa suggest …`   | [Command suggestions](Command-Suggestions)    |
+| `/hexa repo …`      | [Live Skyblock data](Live-Skyblock-Data)      |
 | `/hexa sync …`      | [trilleo.net sync](Trilleo-Sync)              |
 | `/hexa update`      | Check for a [mod update](Updating) now        |
 
@@ -153,6 +155,15 @@ See [Block highlight](Block-Highlight).
 
 See [Scatha tunnels](Scatha-Tunnels).
 
+## Dungeon puzzles
+
+```
+/hexa puzzle                  — which board this is, which doors are shut and how many steps are left
+/hexa puzzle restart          — forget everything and read the room again
+```
+
+See [Dungeon puzzles](Dungeon-Puzzles).
+
 ## World cache
 
 ```
@@ -248,13 +259,29 @@ then by prefix — so `/hexa note open mining` finds "Mining routes":
 /hexa suggest dashboard           — open the "What Hex has learned" screen
 /hexa suggest why <text>          — what it would suggest for <text>, and the full arithmetic
 /hexa suggest forget <command>    — forget one command line
+/hexa suggest refused             — what is being held back for being wrong, and why
+/hexa suggest allow <command>     — let a held back command be suggested again
+/hexa suggest refuse <command>    — keep a command out of the suggestions
 /hexa suggest clear confirm       — forget everything (settings are kept)
 /hexa suggest pause               — keep the suggestions, record nothing new
 /hexa suggest resume              — start learning again
+/hexa suggest words               — list the words you added for chat corrections to leave alone
+/hexa suggest words add <word>    — never correct a word
+/hexa suggest words remove <word> — let it be corrected again
 ```
 
 `/hexa suggest clear` without `confirm` refuses and tells you what it would have done — it is not undoable. See
-[Command suggestions](Command-Suggestions).
+[Command suggestions](Command-Suggestions) and, for `words`, [Chat corrections](Chat-Corrections).
+
+## Live Skyblock data
+
+```
+/hexa repo               — what is loaded, and when it was last checked
+/hexa repo update        — look for newer data now
+/hexa repo item <name>   — an item's Skyblock ID and wiki page (Tab completes the name)
+```
+
+`item` also takes an ID or initials, such as `aotv`. See [Live Skyblock data](Live-Skyblock-Data).
 
 ## trilleo.net sync
 

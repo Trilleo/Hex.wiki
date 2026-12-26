@@ -23,19 +23,23 @@ touch these — the [config menu](Configuration) covers everything — but they 
 | `block_highlights.json` | [Block highlight](Block-Highlight) rules and their settings                      | ✅                               |
 | `block_protection.json` | [Block protection](Block-Protection) rules and lock-on mining                    | ✅                               |
 | `scatha.json`         | [Scatha tunnels](Scatha-Tunnels) settings                                          | ✅                               |
+| `puzzles.json`        | [Dungeon puzzles](Dungeon-Puzzles) settings                                        | ✅                               |
 | `chathighlights.json` | [Chat highlight](Chat-Highlight) rules and their settings                          | ✅                               |
 | `chat_share.json`     | [Share to chat](Share-to-Chat) settings and the panel's last choices               | ✅                               |
-| `suggest.json`        | [Command suggestions](Command-Suggestions) *settings*                              | ✅                               |
+| `suggest.json`        | [Command suggestions](Command-Suggestions) *settings*, and [Chat corrections](Chat-Corrections) with your own words | ✅                               |
 | `notebook.json`       | [Notebook](Notebook) *display settings* — sort, previews, layout, spacing, opacity | ✅                               |
 | `vanilla_keys.json`   | Minecraft's own key bindings, when **MC keys** is on                               | ✅                               |
 | `item_custom.json`    | [Item customizations](Item-Customization)                                          | ❌ per installation              |
 | `colors.json`         | The [colour picker](Colour-Picker)'s recent colours                                | ❌ per installation              |
 | `update.json`         | [Auto-updater](Updating) settings                                                  | ❌ per installation              |
 | `privacy.json`        | Whether [privacy mode](Privacy-Mode) is on                                         | ❌ per installation              |
+| `repo.json`           | [Live Skyblock data](Live-Skyblock-Data) settings                                  | ❌ per installation              |
+| `repo/`               | The downloaded data, about 3 MB. Safe to delete; Hex downloads it again            | ❌ per installation              |
 | `trilleo-sync.json`   | [trilleo.net sync](Trilleo-Sync) settings                                          | ❌ per installation              |
 | `trilleo-account.json` | Your trilleo.net link token — **keep it private**, never share this file           | ❌ never                         |
 | `reminder_state.json` | Every reminder's live countdown                                                    | ❌ per installation              |
 | `suggest/model.json`  | What command suggestions has learned                                               | ❌ per installation              |
+| `suggest/model.v1.json` | What an older Hex had learned, kept from before the upgrade. Safe to delete        | ❌ per installation              |
 | `notebook/index.json` | A summary of your [notes](Notebook), so the list opens without reading them all    | ❌ per installation              |
 | `notebook/notes/`     | One `.md` file per note — **the notes themselves**                                 | ❌ per installation              |
 | `world_cache.json`    | [World cache](World-Cache) settings                                                | ❌ per installation              |

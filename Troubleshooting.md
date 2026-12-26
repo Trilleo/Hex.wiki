@@ -75,8 +75,33 @@ Countdowns are **real time** and keep running while you are logged out. Anything
 - **`?`** in the dashboard (`/hexa suggest dashboard`) shows exactly why a suggestion was ranked where it was, and
   `/hexa suggest why <text>` prints it for the situation you are in now.
 - **○** blocks a command from ever being suggested or recorded again; **✕** forgets one; **☆** pins one.
+- **Player names missing** on Skyblock? Hex reads them from the **Players** widget of the player list. With that turned
+  off, only the players near you are found.
+- A command that has **stopped being suggested** may be held back because the server refused it. `/hexa suggest refused`
+  lists those with the reason, and `/hexa suggest allow <command>` brings one back.
 - **Suggest known commands** off starts you from a clean slate with no shipped defaults.
 - Turn the feature off and chat behaves exactly as vanilla, server tab-completion included.
+
+## New warps or items are not suggested
+
+Run `/hexa repo`. It lists each source of [live Skyblock data](Live-Skyblock-Data), its version and when it was last
+checked.
+
+- **Not downloaded yet**: run `/hexa repo update`, which says what went wrong if it can't.
+- **Privacy mode is on**: nothing is downloaded until you turn it off.
+- **GitHub is refusing requests**: it allows a limited number an hour from one address. Hex tries again by itself.
+- **Up to date, but the item is missing**: the projects that collect the data haven't added it yet.
+
+## Chat corrections are wrong or missing
+
+- **A right word is underlined?** `/hexa suggest words add <word>` stops that for good. Raising **Correction threshold**
+  makes Hex more careful with everything.
+- **A typo isn't corrected?** Hex stays quiet when it could be several words, a player's name or a Skyblock word. It also
+  won't offer a correction again after you sent a line without it, until you restart the game.
+- **The key does nothing, or types a letter?** It only works while a correction is shown. On some keyboard layouts the key
+  waits for a second letter to make an accent; choose another one under **Correction key**.
+- **Nothing is ever corrected?** Check that **Enabled**, **Correct commands** and **Correct messages** are on in the
+  **Command Suggestions** tab. Only English messages are corrected.
 
 ## Suggestions are weak during events
 

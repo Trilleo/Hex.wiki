@@ -3,7 +3,7 @@
 Hex registers its keys under **Options → Controls → Key Binds**, in their own **Hex** category, so they group together
 instead of scattering into Misc.
 
-**Every Hex key ships unbound.** Nothing is taken from you on install, and nothing fires until you have chosen a key for
+**Every key in the table below ships unbound.** Nothing is taken from you on install, and nothing fires until you have chosen a key for
 it. Anything you never bind simply does nothing.
 
 ## The keys
@@ -32,6 +32,7 @@ it. Anything you never bind simply does nothing.
 | **Open Block Protection**      | Opens the protected blocks list                 | [Block protection](Block-Protection)     |
 | **Protect Block You Look At**  | Protects the block under your crosshair         | [Block protection](Block-Protection)     |
 | **Skip Suggested Scatha Tunnel** | Moves on to another suggested tunnel        | [Scatha tunnels](Scatha-Tunnels)         |
+| **Restart Puzzle Solver**      | Reads the puzzle room again from scratch        | [Dungeon puzzles](Dungeon-Puzzles)       |
 | **Open Chat Highlights**       | Opens the chat highlight rules list             | [Chat highlight](Chat-Highlight)         |
 | **Open Share To Chat**         | Opens the share to chat panel                   | [Share to chat](Share-to-Chat)           |
 | **Open Notebook**              | Opens the notebook                              | [Notebook](Notebook)                     |
@@ -47,6 +48,10 @@ This trips people up, so it is worth stating plainly:
 Hex also has [control switches](Control-Switches), which let a key combo *rebind* one of Minecraft's own controls
 mid-game, and [command rings](Command-Rings), whose keys are held to show a ring of commands. Both are set on their own
 screens, not in Minecraft's Controls.
+
+One key works without being set first: the **Correction key** of [Chat corrections](Chat-Corrections), the backtick by
+default. It only does anything while the chat box is open and shows a correction, and types its normal character
+otherwise. Change it in the **Command Suggestions** tab of `/hexa config`.
 
 ## Choosing keys that work
 

@@ -36,10 +36,13 @@ anywhere, and it has no server-side half — there is nothing to install for you
 | [Block protection](Block-Protection)       | Blocks you pick can't be broken by a stray swing; lock-on mining       |
 | [Scatha tunnels](Scatha-Tunnels)           | Fresh Hard Stone for your next scatha tunnel, no gemstones in the way   |
 | [World cache](World-Cache)                 | Remembers blocks after they unload, and lobbies you come back to        |
+| [Dungeon puzzles](Dungeon-Puzzles)         | Solves the Water Board, and corrects course until every door is open    |
 | [Chat highlight](Chat-Highlight)           | Words you pick, repainted in chat, optionally announced or hidden       |
 | [Share to chat](Share-to-Chat)             | Send your coords, island, server or held item to any channel in a click |
 | [Notebook](Notebook)                       | Markdown notes with folders, tags and search, kept between sessions     |
 | [Command suggestions](Command-Suggestions) | Learns the commands you use and completes them, ranked by context       |
+| [Chat corrections](Chat-Corrections)       | Spots typos in commands and messages; one key puts the fix in           |
+| [Live Skyblock data](Live-Skyblock-Data)   | Current warps, items, islands and mobs, without waiting for a mod update |
 | [trilleo.net sync](Trilleo-Sync)           | Uploads your attribute levels and Hunting Box to trilleo.net            |
 | [Auto-update](Updating)                    | Hex downloads new releases itself and applies them on exit              |
 | [Privacy mode](Privacy-Mode)               | One switch that cuts Hex off from every external service                |
@@ -73,4 +76,6 @@ endorsed by Hypixel.
 Hex is in **early development** — features land regularly, and
 the [changelog](https://github.com/Trilleo/Hex/blob/master/CHANGELOG.md)
 is the record of what changed when. The mod is released into the public domain under
-[CC0 1.0](https://github.com/Trilleo/Hex/blob/master/LICENSE).
+[CC0 1.0](https://github.com/Trilleo/Hex/blob/master/LICENSE). The word list behind
+[Chat corrections](Chat-Corrections) comes from SCOWL and keeps
+[its own licence](https://github.com/Trilleo/Hex/blob/master/src/main/resources/assets/hex/suggest/words.LICENSE.txt).
